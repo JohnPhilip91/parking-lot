@@ -8,7 +8,7 @@ export class Client {
   @PrimaryGeneratedColumn('uuid')
   id: string;
   
-  @ApiProperty({ example: 'Pedro Luis', description: 'Nome do cliente' })
+  @ApiProperty({ example: 'João Santos', description: 'Nome do cliente' })
   @Column()
   name: string;
 
